@@ -9,4 +9,6 @@ export default defineConfig(({ command, isPreview }) => ({
     environment: 'jsdom',
     setupFiles: './src/test/setup.ts',
   },
-}))
+base: command === 'serve' && !isPreview ? '/' : '/react-pokemon-zukan/',
+}));
+
